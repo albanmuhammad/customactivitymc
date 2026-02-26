@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Phone API Activity Config</title>
+    <script src="js/jquery.min.js"></script>
+    <script src="js/postmonger.js"></script>
+  </head>
+  <body>
+    <div id="step1">
+      <h3>Konfigurasi Phone API Activity</h3>
+      <label>Nama API Target:</label>
+      <input type="text" id="apiName" placeholder="Masukkan nama API" />
+
+      <label>Phone Number Field:</label>
+      <select id="phoneField">
+        <option value="{{Contact.Attribute.MobilePhone}}">Mobile Phone</option>
+        <option value="{{Contact.Attribute.Phone}}">Phone</option>
+      </select>
+
+      <button id="btnDone">Done</button>
+    </div>
+
+    <script src="customActivity.js"></script>
+  </body>
+</html>

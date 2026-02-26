@@ -1,0 +1,68 @@
+{
+  "workflowApiVersion": "1.1",
+  "metaData": {
+    "icon": "images/icon.png",
+    "category": "custom",
+    "isConfigured": false
+  },
+  "type": "REST",
+  "lang": {
+    "en-US": {
+      "name": "My Phone API Activity",
+      "description": "Send phone number to external API"
+    }
+  },
+  "arguments": {
+    "execute": {
+      "inArguments": [
+        {
+          "phoneNumber": "{{Contact.Attribute.MobilePhone}}"
+        }
+      ],
+      "outArguments": [],
+      "timeout": 10000,
+      "retryCount": 2,
+      "retryDelay": 1000,
+      "concurrentRequests": 5,
+      "url": "https://your-server.com/execute"
+    }
+  },
+  "configurationArguments": {
+    "applicationExtensionKey": "YOUR-APP-EXTENSION-KEY-FROM-INSTALLED-PACKAGE",
+    "publish": {
+      "url": "https://your-server.com/publish"
+    },
+    "save": {
+      "url": "https://your-server.com/save"
+    },
+    "validate": {
+      "url": "https://your-server.com/validate"
+    },
+    "stop": {
+      "url": "https://your-server.com/stop"
+    }
+  },
+  "userInterfaces": {
+    "configModal": {
+      "url": "index.html",
+      "height": 400,
+      "width": 600,
+      "fullscreen": false
+    }
+  },
+  "schema": {
+    "arguments": {
+      "execute": {
+        "inArguments": [
+          {
+            "phoneNumber": {
+              "dataType": "Text",
+              "isNullable": false,
+              "direction": "in"
+            }
+          }
+        ]
+      }
+    }
+  }
+}
