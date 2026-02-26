@@ -24,22 +24,22 @@
       "retryCount": 2,
       "retryDelay": 1000,
       "concurrentRequests": 5,
-      "url": "https://your-server.com/execute"
+      "url": "https://customactivitymc.vercel.app/api/execute"
     }
   },
   "configurationArguments": {
     "applicationExtensionKey": "YOUR-APP-EXTENSION-KEY-FROM-INSTALLED-PACKAGE",
     "publish": {
-      "url": "https://your-server.com/publish"
+      "url": "https://customactivitymc.vercel.app/api/publish"
     },
     "save": {
-      "url": "https://your-server.com/save"
+      "url": "https://customactivitymc.vercel.app/api/save"
     },
     "validate": {
-      "url": "https://your-server.com/validate"
+      "url": "https://customactivitymc.vercel.app/api/validate"
     },
     "stop": {
-      "url": "https://your-server.com/stop"
+      "url": "https://customactivitymc.vercel.app/api/stop"
     }
   },
   "userInterfaces": {
