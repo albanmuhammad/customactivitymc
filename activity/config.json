@@ -28,7 +28,7 @@
     }
   },
   "configurationArguments": {
-    "applicationExtensionKey": "YOUR-APP-EXTENSION-KEY-FROM-INSTALLED-PACKAGE",
+    "applicationExtensionKey": "76302a8d-a005-4c84-876b-3b9d8c1a2779",
     "publish": {
       "url": "https://customactivitymc.vercel.app/api/publish"
     },
